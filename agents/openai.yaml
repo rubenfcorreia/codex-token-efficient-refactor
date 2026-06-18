@@ -1,0 +1,3 @@
+interface:
+  display_name: "Codex Token Efficient Refactor"
+  short_description: "Edit large Python repos with minimal context and targeted validation."
